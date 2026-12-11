@@ -20,7 +20,7 @@ The project also compares CPU and GPU execution times to analyze the performance
 |---|---|
 | Hussain Ahmad | Setup and Data Preparation |
 | Ali Raza | Model Training |
-| Hanan Zubair | Testing and Performance Evaluation |
+Ahmad Raza  | Testing and Performance Evaluation |
 
 ## Technologies Used
 - Python
@@ -81,7 +81,7 @@ The project evaluates:
 - Explore more efficient CUDA kernel implementations.
 
 ## Authors
-**Hussain Ahmad | Ali Raza | Hanan Zubair**
+**Hussain Ahmad | Ali Raza | Ahmad Raza**
 
 The University of Lahore  
 BS Computer Science – 7th Semester
